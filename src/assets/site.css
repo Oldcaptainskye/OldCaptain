@@ -141,6 +141,8 @@ h2{font-size:clamp(1.7rem,3.3vw,2.2rem);margin-bottom:1rem}
 footer{padding:3rem 0;border-top:1px solid var(--line);font-size:.92rem;color:var(--sage)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between}
 footer a{color:var(--ink)}
+footer .wrap{align-items:center}
+footer .foot-left{display:flex;flex-direction:column;gap:1.5rem}
 footer .built-by{display:flex;align-items:center;gap:.8rem;margin-left:auto}
 footer .built-by img{height:60px;width:auto;display:block}
 @media(max-width:640px){footer .built-by{margin-left:0;width:100%}}
