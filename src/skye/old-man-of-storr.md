@@ -3,6 +3,8 @@ layout: base.njk
 title: "Old Man of Storr from Portree: Getting There & Walk Guide"
 description: "How to get to the Old Man of Storr from Portree: 14 minutes by car, a 3.8 km walk, parking and tips from a guest house five minutes from the town centre."
 permalink: "/skye/old-man-of-storr/"
+englishOnly: true
+englishOnlyParent: "/skye/"
 ogImage: "/uploads/hero-storr.webp"
 ---
 <section><div class="wrap">

@@ -8,10 +8,13 @@
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 {% if noindex %}<meta name="robots" content="noindex">{% endif %}
 {%- set basePath = page.url | stripLang %}
+{%- set switchPath = (englishOnlyParent or "/") if englishOnly else basePath %}
+{%- if not englishOnly %}
 {%- for l in site.languages %}
 <link rel="alternate" hreflang="{{ l[0] }}" href="{{ site.url }}{{ basePath | localeUrl(l[0]) }}">
 {%- endfor %}
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ basePath }}">
+{%- endif %}
 <meta property="og:title" content="{{ seoTitle or title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:image" content="{{ site.url }}{{ ogImage or site.heroImage }}">
@@ -58,7 +61,7 @@
   </nav>
   <div class="langs" aria-label="Language">
     {%- for l in site.languages %}
-    {%- if l[0] == lang %}<span aria-current="true">{{ l[1] }}</span>{% else %}<a href="{{ basePath | localeUrl(l[0]) }}" hreflang="{{ l[0] }}" lang="{{ l[0] }}">{{ l[1] }}</a>{% endif %}
+    {%- if l[0] == lang %}<span aria-current="true">{{ l[1] }}</span>{% else %}<a href="{{ switchPath | localeUrl(l[0]) }}" hreflang="{{ l[0] }}" lang="{{ l[0] }}">{{ l[1] }}</a>{% endif %}
     {%- endfor %}
   </div>
 </header>
