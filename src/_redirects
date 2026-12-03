@@ -44,6 +44,12 @@
 /de/hb_accommodation/zimmer-5-doppelbett/  /de/rooms/room-5/  301
 /zh/*  /  301
 
+# Storr article exists in English only: send translated URLs Google remembers to it
+/de/skye/old-man-of-storr/  /skye/old-man-of-storr/  301
+/fr/skye/old-man-of-storr/  /skye/old-man-of-storr/  301
+/es/skye/old-man-of-storr/  /skye/old-man-of-storr/  301
+/it/skye/old-man-of-storr/  /skye/old-man-of-storr/  301
+
 # Old WordPress RSS/Atom feeds: gone for good
 /feed/*  /  410
 /comments/feed/*  /  410
